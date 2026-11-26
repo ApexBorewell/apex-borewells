@@ -1,0 +1,1394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Borewells &amp; Pump Services | Kolhapur, Pune &amp; Goa</title>
+  <meta name="description" content="Apex Borewells & Pump Services (Prop. Madhukar Patil), R. K. Nagar, Kolhapur — 30+ years experience in borewell drilling, flushing, submersible pump repair & motor rewinding across Kolhapur, Pune & Goa. Call +91 94232 80962." />
+  <meta name="keywords" content="Borewell Services Kolhapur, R K Nagar Kolhapur Motor Repair, Submersible Pump Repair Pune, Borewell Contractors Goa, Motor Rewinding Kolhapur, Borewell Flushing, Water Pump Repair" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #0b3d91;
+      --primary-dark: #072a66;
+      --accent: #0284c7;
+      --accent-soft: #e0f2fe;
+      --whatsapp: #16a34a;
+      --whatsapp-dark: #15803d;
+      --call: #ea580c;
+      --call-dark: #c2410c;
+      --text: #0f172a;
+      --muted: #475569;
+      --bg: #f8fafc;
+      --white: #ffffff;
+      --border: #e2e8f0;
+      --radius: 14px;
+      --shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+      padding-bottom: 72px;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 68px;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--primary);
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 16px;
+      line-height: 1.2;
+      color: var(--primary);
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: none;
+      gap: 22px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: #e2e8f0;
+      border-radius: 999px;
+      padding: 3px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: var(--white);
+    }
+
+    .header-call {
+      display: none;
+      text-decoration: none;
+      background: var(--call);
+      color: var(--white);
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 14px;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .header-call:hover {
+      background: var(--call-dark);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background:
+        linear-gradient(135deg, rgba(7, 42, 102, 0.91) 0%, rgba(11, 61, 145, 0.85) 55%, rgba(3, 105, 161, 0.83) 100%),
+        url('https://images.pexels.com/photos/41165485/pexels-photo-41165485.jpeg?auto=compress&cs=tinysrgb&w=1200') center/cover no-repeat;
+      color: var(--white);
+      padding: 50px 0 58px;
+    }
+
+    .hero-anim {
+      animation: heroFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .hero-anim-delay {
+      animation: heroFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both;
+    }
+
+    @keyframes heroFadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      letter-spacing: 0.2px;
+      backdrop-filter: blur(4px);
+    }
+
+    .hero h1 {
+      font-size: 30px;
+      line-height: 1.25;
+      font-weight: 800;
+      margin-bottom: 14px;
+      max-width: 760px;
+    }
+
+    .hero p {
+      font-size: 15px;
+      color: #e2e8f0;
+      max-width: 660px;
+      margin-bottom: 24px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 11px;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.18s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-call {
+      background: var(--call);
+      color: var(--white);
+    }
+
+    .btn-call:hover {
+      background: var(--call-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-wa {
+      background: var(--whatsapp);
+      color: var(--white);
+    }
+
+    .btn-wa:hover {
+      background: var(--whatsapp-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.14);
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(4px);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    /* Subtle Pulse on Primary CTAs */
+    .pulse-call {
+      animation: softPulseCall 2.6s infinite;
+    }
+
+    .pulse-wa {
+      animation: softPulseWa 2.8s infinite;
+    }
+
+    @keyframes softPulseCall {
+      0% { box-shadow: 0 0 0 0 rgba(234, 88, 12, 0.55); }
+      70% { box-shadow: 0 0 0 11px rgba(234, 88, 12, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(234, 88, 12, 0); }
+    }
+
+    @keyframes softPulseWa {
+      0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.5); }
+      70% { box-shadow: 0 0 0 10px rgba(22, 163, 74, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .stat-card {
+      background: rgba(7, 42, 102, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 12px;
+      padding: 14px;
+      backdrop-filter: blur(6px);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(125, 211, 252, 0.6);
+    }
+
+    .stat-card strong {
+      display: block;
+      font-size: 22px;
+      font-weight: 800;
+      color: #7dd3fc;
+    }
+
+    .stat-card span {
+      font-size: 12px;
+      color: #e2e8f0;
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Sections */
+    section {
+      padding: 48px 0;
+    }
+
+    .section-head {
+      margin-bottom: 26px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 6px;
+    }
+
+    .section-head h2 {
+      font-size: 25px;
+      line-height: 1.3;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 650px;
+    }
+
+    /* Services Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.12);
+    }
+
+    .card-img-wrap {
+      position: relative;
+      height: 195px;
+      width: 100%;
+      background: linear-gradient(135deg, var(--primary-dark), var(--accent));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .card-img-wrap.studio-photo {
+      background: #ffffff;
+      border-bottom: 1px solid #f1f5f9;
+      padding: 10px;
+    }
+
+    .card-img-fallback {
+      font-size: 42px;
+      opacity: 0.85;
+    }
+
+    .card-img-wrap img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .card-img-wrap.studio-photo img {
+      position: relative;
+      object-fit: contain;
+      padding: 4px;
+    }
+
+    .card:hover .card-img-wrap img {
+      transform: scale(1.05);
+    }
+
+    .card-body {
+      padding: 18px 20px 22px;
+      flex: 1;
+    }
+
+    .card h3 {
+      font-size: 17px;
+      margin-bottom: 8px;
+      color: var(--primary-dark);
+    }
+
+    .card p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* Service Areas */
+    .area-section {
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .area-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 20px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .area-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow);
+    }
+
+    .area-card.primary-hub {
+      border-top-color: var(--primary);
+    }
+
+    .area-badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--primary);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .area-card ul {
+      list-style: none;
+      margin-top: 12px;
+    }
+
+    .area-card li {
+      font-size: 14px;
+      color: var(--muted);
+      padding: 4px 0;
+    }
+
+    .area-card li::before {
+      content: "✓ ";
+      color: var(--whatsapp);
+      font-weight: 800;
+    }
+
+    /* Why Us */
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+
+    .why-item:hover {
+      transform: translateY(-2px);
+      border-color: #93c5fd;
+    }
+
+    .why-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 14px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .why-item h4 {
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .why-item p {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* Contact & Inquiry Form */
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .form-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 14px;
+      background: #ffffff;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.14);
+    }
+
+    .info-box {
+      background: var(--primary-dark);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .info-box h3 {
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    .info-row {
+      margin-bottom: 14px;
+      font-size: 14px;
+      color: #e2e8f0;
+    }
+
+    .info-row strong {
+      display: block;
+      color: #7dd3fc;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 2px;
+    }
+
+    .info-row a {
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 28px 0;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    footer strong {
+      color: var(--white);
+    }
+
+    /* Mobile Sticky Bottom Bar */
+    .mobile-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 200;
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 10px 14px;
+      box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.12);
+    }
+
+    .mobile-bar a {
+      text-align: center;
+      padding: 11px 10px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      color: var(--white);
+    }
+
+    /* Accessibility: Respect reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      .hero-anim, .hero-anim-delay, .pulse-call, .pulse-wa {
+        animation: none !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+
+    /* Desktop Breakpoint */
+    @media (min-width: 768px) {
+      body {
+        padding-bottom: 0;
+      }
+
+      .nav-links {
+        display: flex;
+      }
+
+      .header-call {
+        display: inline-flex;
+      }
+
+      .hero {
+        padding: 76px 0 84px;
+      }
+
+      .hero h1 {
+        font-size: 42px;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .contact-wrap {
+        grid-template-columns: 1.25fr 0.95fr;
+      }
+
+      .mobile-bar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#home" class="brand">
+        <div class="brand-icon">AB</div>
+        <div class="brand-text">
+          <strong data-i18n="brandName">Apex Borewells &amp; Pump Services</strong>
+          <span data-i18n="brandTag">Kolhapur • Pune • Goa</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#areas" data-i18n="navAreas">Service Areas</a>
+        <a href="#why-us" data-i18n="navWhy">Why Us</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button class="lang-btn active" id="btnEn" onclick="setLang('en')">EN</button>
+          <button class="lang-btn" id="btnMr" onclick="setLang('mr')">मराठी</button>
+        </div>
+        <a href="tel:+919423280962" class="header-call js-call-link" data-i18n="callNow">Call Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-anim">
+        <div class="hero-badge" data-i18n="heroBadge">30+ Years Experience • R. K. Nagar, Kolhapur • Serving Pune &amp; Goa</div>
+        <h1 data-i18n="heroTitle">Complete Borewell Drilling, Submersible Pump Repair &amp; Motor Rewinding Solutions</h1>
+        <p data-i18n="heroDesc">Led by Mr. Madhukar Patil with 30+ years of hands-on field expertise—fast, reliable water-pump and borewell services for farms, housing societies, bungalows, farmhouses, and industrial sites across Kolhapur, Pune, and Goa.</p>
+
+        <div class="hero-cta">
+          <a href="tel:+919423280962" class="btn btn-call pulse-call js-call-link" data-i18n="btnCall">📞 Call Now</a>
+          <a href="https://wa.me/919423280962" class="btn btn-wa pulse-wa js-wa-direct" target="_blank" rel="noopener" data-i18n="btnWa">💬 WhatsApp Inquiry</a>
+          <a href="#contact" class="btn btn-outline" data-i18n="btnQuote">Get Free Estimate</a>
+        </div>
+      </div>
+
+      <div class="stats-grid hero-anim-delay">
+        <div class="stat-card">
+          <strong class="js-counter" data-target="30" data-suffix="+">30+</strong>
+          <span data-i18n="stat1">Years Field Experience</span>
+        </div>
+        <div class="stat-card">
+          <strong class="js-counter" data-target="1500" data-suffix="+">1,500+</strong>
+          <span data-i18n="stat2">Pumps &amp; Borewells Serviced</span>
+        </div>
+        <div class="stat-card">
+          <strong>3 Regions</strong>
+          <span data-i18n="stat3">Kolhapur, Pune &amp; Goa</span>
+        </div>
+        <div class="stat-card">
+          <strong>GST</strong>
+          <span data-i18n="stat4">Billing &amp; AMC Available</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag" data-i18n="srvTag">Our Expertise</span>
+        <h2 data-i18n="srvHeading">Our Borewell &amp; Pump Services</h2>
+        <p data-i18n="srvSub">End-to-end technical support for agricultural, domestic, commercial, and industrial water systems.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Service 1: Uses your studio pumps photo (pumps.jpg / pumps.png) -->
+        <div class="card reveal">
+          <div class="card-img-wrap studio-photo">
+            <img
+              src="pumps.jpg"
+              data-fallbacks="pumps.png,pumps.jpeg,https://images.pexels.com/photos/32489252/pexels-photo-32489252.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Submersible water pump repair and installation"
+              loading="lazy"
+              onerror="handleSmartImageFallback(this)"
+            />
+          </div>
+          <div class="card-body">
+            <h3 data-i18n="s1Title">Submersible Pump Repair &amp; Fitting</h3>
+            <p data-i18n="s1Desc">Repairing, installation, and servicing of all major brands of V4, V6, V8 submersible and open-well pumps.</p>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="card reveal">
+          <div class="card-img-wrap">
+            <span class="card-img-fallback">🔩</span>
+            <img src="https://images.pexels.com/photos/15391048/pexels-photo-15391048.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Borewell drilling machine rig and flushing work" loading="lazy" onerror="this.style.display='none'" />
+          </div>
+          <div class="card-body">
+            <h3 data-i18n="s2Title">Borewell Drilling &amp; Flushing</h3>
+            <p data-i18n="s2Desc">New borewell work, high-pressure air compressor cleaning/flushing, and borewell yield restoration.</p>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="card reveal">
+          <div class="card-img-wrap">
+            <span class="card-img-fallback">⚡</span>
+            <img src="https://images.pexels.com/photos/5532985/pexels-photo-5532985.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Electric motor rewinding and workshop repair" loading="lazy" onerror="this.style.display='none'" />
+          </div>
+          <div class="card-body">
+            <h3 data-i18n="s3Title">Electric Motor Rewinding</h3>
+            <p data-i18n="s3Desc">Precision copper winding for single-phase and three-phase submersible, monoblock, and industrial motors.</p>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="card reveal">
+          <div class="card-img-wrap">
+            <span class="card-img-fallback">🪝</span>
+            <img src="https://images.pexels.com/photos/21047659/pexels-photo-21047659.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Deep borewell stuck motor and pipe retrieval" loading="lazy" onerror="this.style.display='none'" />
+          </div>
+          <div class="card-body">
+            <h3 data-i18n="s4Title">Stuck Pump &amp; Pipe Retrieval</h3>
+            <p data-i18n="s4Desc">Safe extraction of fallen or jammed motors, HDPE/GI pipes, and cables from deep borewells without damaging casing.</p>
+          </div>
+        </div>
+
+        <!-- Service 5: Uses your studio starter/panel photo (starter.png / starter.jpg) -->
+        <div class="card reveal">
+          <div class="card-img-wrap studio-photo">
+            <img
+              src="starter.png"
+              data-fallbacks="starter.jpg,starter.jpeg,https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Motor starter control panel and submersible cable work"
+              loading="lazy"
+              onerror="handleSmartImageFallback(this)"
+            />
+          </div>
+          <div class="card-body">
+            <h3 data-i18n="s5Title">Starter, Panel &amp; Cable Work</h3>
+            <p data-i18n="s5Desc">Installation and troubleshooting of auto-switches, DOL/Star-Delta starters, flat cables, and dry-run protection panels.</p>
+          </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="card reveal">
+          <div class="card-img-wrap">
+            <span class="card-img-fallback">🏢</span>
+            <img src="https://images.pexels.com/photos/29248902/pexels-photo-29248902.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Society and industrial water pipeline and pump room AMC" loading="lazy" onerror="this.style.display='none'" />
+          </div>
+          <div class="card-body">
+            <h3 data-i18n="s6Title">Society, Farmhouse &amp; Industrial AMC</h3>
+            <p data-i18n="s6Desc">Scheduled maintenance contracts for housing societies, resorts, factories, and farmhouses in Pune, Goa, and Kolhapur.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Areas -->
+  <section class="area-section" id="areas">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag" data-i18n="areaTag">Wide Coverage</span>
+        <h2 data-i18n="areaHeading">Where We Serve</h2>
+        <p data-i18n="areaSub">Based in R. K. Nagar, Kolhapur with dedicated on-site project teams for Pune, Goa, and surrounding districts.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="area-card primary-hub reveal">
+          <span class="area-badge" data-i18n="a1Badge">Primary Hub • Daily Service</span>
+          <h3 data-i18n="a1Title">Kolhapur &amp; Western Maharashtra</h3>
+          <p data-i18n="a1Desc">Fast doorstep repair, workshop motor rewinding, and agricultural/residential borewell works.</p>
+          <ul>
+            <li data-i18n="a1l1">R. K. Nagar, Kolhapur City, Karveer, Kagal, Ichalkaranji</li>
+            <li data-i18n="a1l2">Panhala, Hatkanangale, Shirol, Gadhinglaj</li>
+            <li data-i18n="a1l3">Sangli, Miraj, Satara, Karad &amp; Nipani Border</li>
+          </ul>
+        </div>
+
+        <div class="area-card reveal">
+          <span class="area-badge" data-i18n="a2Badge">Commercial &amp; Societies</span>
+          <h3 data-i18n="a2Title">Pune &amp; PCMC Region</h3>
+          <p data-i18n="a2Desc">Project-based borewell contracts, society pump room maintenance, and heavy submersible installations.</p>
+          <ul>
+            <li data-i18n="a2l1">Pune City, Pimpri-Chinchwad (PCMC)</li>
+            <li data-i18n="a2l2">Hinjewadi, Wakad, Baner, Wagholi, Kharadi</li>
+            <li data-i18n="a2l3">Mulshi, Lonavala, Shirval &amp; Industrial MIDC</li>
+          </ul>
+        </div>
+
+        <div class="area-card reveal">
+          <span class="area-badge" data-i18n="a3Badge">Resorts &amp; Farmhouses</span>
+          <h3 data-i18n="a3Title">Goa &amp; Konkan Belt</h3>
+          <p data-i18n="a3Desc">Specialized coastal borewell solutions, stainless-steel pump setups, and resort water-system servicing.</p>
+          <ul>
+            <li data-i18n="a3l1">North Goa (Mapusa, Panaji, Calangute, Pernem)</li>
+            <li data-i18n="a3l2">South Goa (Margao, Ponda, Vasco, Canacona)</li>
+            <li data-i18n="a3l3">Sindhudurg, Sawantwadi, Kudal &amp; Ratnagiri</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why-us">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag" data-i18n="whyTag">Trust &amp; Quality</span>
+        <h2 data-i18n="whyHeading">Why Customers Choose Apex</h2>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-item reveal">
+          <div class="why-num">1</div>
+          <div>
+            <h4 data-i18n="w1Title">30+ Years Proven Technical Expertise</h4>
+            <p data-i18n="w1Desc">Supervised by Mr. Madhukar Patil using ISI-grade copper winding wire and genuine bushes, seals, and bearings.</p>
+          </div>
+        </div>
+
+        <div class="why-item reveal">
+          <div class="why-num">2</div>
+          <div>
+            <h4 data-i18n="w2Title">Quick Breakdown Response</h4>
+            <p data-i18n="w2Desc">We understand water supply cannot wait—priority troubleshooting for farms, societies, and hotels.</p>
+          </div>
+        </div>
+
+        <div class="why-item reveal">
+          <div class="why-num">3</div>
+          <div>
+            <h4 data-i18n="w3Title">Transparent &amp; Fair Estimates</h4>
+            <p data-i18n="w3Desc">Clear inspection and upfront cost estimate before starting major repair or borewell work.</p>
+          </div>
+        </div>
+
+        <div class="why-item reveal">
+          <div class="why-num">4</div>
+          <div>
+            <h4 data-i18n="w4Title">Professional Documentation &amp; Billing</h4>
+            <p data-i18n="w4Desc">Suitable for builders, housing societies, resorts, and industrial clients requiring proper bills.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" style="background:#ffffff; border-top:1px solid var(--border);">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag" data-i18n="cntTag">Book a Site Visit</span>
+        <h2 data-i18n="cntHeading">Request a Call Back or WhatsApp Quote</h2>
+        <p data-i18n="cntSub">Fill in your city and requirement—your details will open directly in WhatsApp for quick response.</p>
+      </div>
+
+      <div class="contact-wrap">
+        <form class="form-box reveal" id="inquiryForm" onsubmit="sendWhatsApp(event)">
+          <div class="form-group">
+            <label for="custName" data-i18n="fName">Your Name *</label>
+            <input type="text" id="custName" required placeholder="e.g. Rajesh Patil" />
+          </div>
+
+          <div class="form-group">
+            <label for="custPhone" data-i18n="fPhone">Mobile Number *</label>
+            <input type="tel" id="custPhone" required placeholder="e.g. 98XXXXXXXX" />
+          </div>
+
+          <div class="form-group">
+            <label for="custCity" data-i18n="fCity">Location / City *</label>
+            <select id="custCity" required>
+              <option value="Kolhapur">Kolhapur / Sangli / Satara</option>
+              <option value="Pune">Pune / PCMC</option>
+              <option value="Goa">Goa (North / South)</option>
+              <option value="Konkan">Konkan (Sindhudurg / Ratnagiri)</option>
+              <option value="Other">Other Location</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="custService" data-i18n="fService">Required Service *</label>
+            <select id="custService" required>
+              <option value="Submersible Pump Repair">Submersible Pump Repair / Installation</option>
+              <option value="Motor Rewinding">Motor Rewinding</option>
+              <option value="Borewell Drilling / Flushing">Borewell Drilling / Flushing</option>
+              <option value="Stuck Pump Retrieval">Stuck Pump / Pipe Retrieval</option>
+              <option value="Starter / Panel Work">Starter / Control Panel Repair</option>
+              <option value="Society / Industrial AMC">Society / Farmhouse / Industrial AMC</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="custMsg" data-i18n="fMsg">Problem / Requirement Details</label>
+            <textarea id="custMsg" rows="3" placeholder="Mention HP, borewell depth, or issue..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-wa" style="width:100%;" data-i18n="fSubmit">💬 Send Inquiry on WhatsApp</button>
+        </form>
+
+        <div class="info-box reveal">
+          <div>
+            <h3 data-i18n="infoTitle">Direct Contact</h3>
+            <p style="font-size:14px; color:#cbd5e1; margin-bottom:20px;" data-i18n="infoSub">Speak directly with our technical team for emergency motor breakdown or new project consultation.</p>
+
+            <div class="info-row">
+              <strong data-i18n="lblProprietor">Proprietor &amp; Technical Head</strong>
+              <span data-i18n="proprietorName">Mr. Madhukar Patil (30+ Years Exp.)</span>
+            </div>
+
+            <div class="info-row">
+              <strong data-i18n="lblPhone">Phone / WhatsApp</strong>
+              <a href="tel:+919423280962" class="js-call-link js-phone-display">+91 94232 80962</a>
+            </div>
+
+            <div class="info-row">
+              <strong data-i18n="lblOffice">Head Workshop (Kolhapur)</strong>
+              <span class="js-address-display" data-i18n="officeAddr">R. K. Nagar, Kolhapur, Maharashtra - 416013</span>
+            </div>
+
+            <div class="info-row">
+              <strong data-i18n="lblHours">Working Hours</strong>
+              <span data-i18n="hoursText">Mon – Sun: 8:00 AM to 8:00 PM (Emergency Support Available)</span>
+            </div>
+          </div>
+
+          <a href="tel:+919423280962" class="btn btn-call js-call-link" style="width:100%;" data-i18n="btnCallDirect">📞 Tap to Call Immediately</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p><strong>Apex Borewells &amp; Pump Services</strong> — <span data-i18n="footerAreas">R. K. Nagar, Kolhapur • Pune • Goa • Western Maharashtra</span></p>
+      <p style="margin-top:6px; opacity:0.75;" data-i18n="footerCopy">© 2026 Apex Borewells &amp; Pump Services (Prop. Madhukar Patil). All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Action Bar -->
+  <div class="mobile-bar">
+    <a href="tel:+919423280962" class="btn-call js-call-link" data-i18n="mobCall">📞 Call Now</a>
+    <a href="https://wa.me/919423280962" class="btn-wa js-wa-direct" target="_blank" rel="noopener" data-i18n="mobWa">💬 WhatsApp</a>
+  </div>
+
+  <script>
+    const CONFIG = {
+      phoneDisplay: "+91 94232 80962",
+      phoneTel: "+919423280962",
+      whatsappNumber: "919423280962",
+      addressEn: "R. K. Nagar, Kolhapur, Maharashtra - 416013",
+      addressMr: "आर. के. नगर, कोल्हापूर, महाराष्ट्र - ४१६०१३"
+    };
+
+    const TRANSLATIONS = {
+      en: {
+        brandName: "Apex Borewells & Pump Services",
+        brandTag: "Kolhapur • Pune • Goa",
+        navServices: "Services",
+        navAreas: "Service Areas",
+        navWhy: "Why Us",
+        navContact: "Contact",
+        callNow: "Call Now",
+        heroBadge: "30+ Years Experience • R. K. Nagar, Kolhapur • Serving Pune & Goa",
+        heroTitle: "Complete Borewell Drilling, Submersible Pump Repair & Motor Rewinding Solutions",
+        heroDesc: "Led by Mr. Madhukar Patil with 30+ years of hands-on field expertise—fast, reliable water-pump and borewell services for farms, housing societies, bungalows, farmhouses, and industrial sites across Kolhapur, Pune, and Goa.",
+        btnCall: "📞 Call Now",
+        btnWa: "💬 WhatsApp Inquiry",
+        btnQuote: "Get Free Estimate",
+        stat1: "Years Field Experience",
+        stat2: "Pumps & Borewells Serviced",
+        stat3: "Kolhapur, Pune & Goa",
+        stat4: "Billing & AMC Available",
+        srvTag: "Our Expertise",
+        srvHeading: "Our Borewell & Pump Services",
+        srvSub: "End-to-end technical support for agricultural, domestic, commercial, and industrial water systems.",
+        s1Title: "Submersible Pump Repair & Fitting",
+        s1Desc: "Repairing, installation, and servicing of all major brands of V4, V6, V8 submersible and open-well pumps.",
+        s2Title: "Borewell Drilling & Flushing",
+        s2Desc: "New borewell work, high-pressure air compressor cleaning/flushing, and borewell yield restoration.",
+        s3Title: "Electric Motor Rewinding",
+        s3Desc: "Precision copper winding for single-phase and three-phase submersible, monoblock, and industrial motors.",
+        s4Title: "Stuck Pump & Pipe Retrieval",
+        s4Desc: "Safe extraction of fallen or jammed motors, HDPE/GI pipes, and cables from deep borewells without damaging casing.",
+        s5Title: "Starter, Panel & Cable Work",
+        s5Desc: "Installation and troubleshooting of auto-switches, DOL/Star-Delta starters, flat cables, and dry-run protection panels.",
+        s6Title: "Society, Farmhouse & Industrial AMC",
+        s6Desc: "Scheduled maintenance contracts for housing societies, resorts, factories, and farmhouses in Pune, Goa, and Kolhapur.",
+        areaTag: "Wide Coverage",
+        areaHeading: "Where We Serve",
+        areaSub: "Based in R. K. Nagar, Kolhapur with dedicated on-site project teams for Pune, Goa, and surrounding districts.",
+        a1Badge: "Primary Hub • Daily Service",
+        a1Title: "Kolhapur & Western Maharashtra",
+        a1Desc: "Fast doorstep repair, workshop motor rewinding, and agricultural/residential borewell works.",
+        a1l1: "R. K. Nagar, Kolhapur City, Karveer, Kagal, Ichalkaranji",
+        a1l2: "Panhala, Hatkanangale, Shirol, Gadhinglaj",
+        a1l3: "Sangli, Miraj, Satara, Karad & Nipani Border",
+        a2Badge: "Commercial & Societies",
+        a2Title: "Pune & PCMC Region",
+        a2Desc: "Project-based borewell contracts, society pump room maintenance, and heavy submersible installations.",
+        a2l1: "Pune City, Pimpri-Chinchwad (PCMC)",
+        a2l2: "Hinjewadi, Wakad, Baner, Wagholi, Kharadi",
+        a2l3: "Mulshi, Lonavala, Shirval & Industrial MIDC",
+        a3Badge: "Resorts & Farmhouses",
+        a3Title: "Goa & Konkan Belt",
+        a3Desc: "Specialized coastal borewell solutions, stainless-steel pump setups, and resort water-system servicing.",
+        a3l1: "North Goa (Mapusa, Panaji, Calangute, Pernem)",
+        a3l2: "South Goa (Margao, Ponda, Vasco, Canacona)",
+        a3l3: "Sindhudurg, Sawantwadi, Kudal & Ratnagiri",
+        whyTag: "Trust & Quality",
+        whyHeading: "Why Customers Choose Apex",
+        w1Title: "30+ Years Proven Technical Expertise",
+        w1Desc: "Supervised by Mr. Madhukar Patil using ISI-grade copper winding wire and genuine bushes, seals, and bearings.",
+        w2Title: "Quick Breakdown Response",
+        w2Desc: "We understand water supply cannot wait—priority troubleshooting for farms, societies, and hotels.",
+        w3Title: "Transparent & Fair Estimates",
+        w3Desc: "Clear inspection and upfront cost estimate before starting major repair or borewell work.",
+        w4Title: "Professional Documentation & Billing",
+        w4Desc: "Suitable for builders, housing societies, resorts, and industrial clients requiring proper bills.",
+        cntTag: "Book a Site Visit",
+        cntHeading: "Request a Call Back or WhatsApp Quote",
+        cntSub: "Fill in your city and requirement—your details will open directly in WhatsApp for quick response.",
+        fName: "Your Name *",
+        fPhone: "Mobile Number *",
+        fCity: "Location / City *",
+        fService: "Required Service *",
+        fMsg: "Problem / Requirement Details",
+        fSubmit: "💬 Send Inquiry on WhatsApp",
+        infoTitle: "Direct Contact",
+        infoSub: "Speak directly with our technical team for emergency motor breakdown or new project consultation.",
+        lblProprietor: "Proprietor & Technical Head",
+        proprietorName: "Mr. Madhukar Patil (30+ Years Exp.)",
+        lblPhone: "Phone / WhatsApp",
+        lblOffice: "Head Workshop (Kolhapur)",
+        officeAddr: CONFIG.addressEn,
+        lblHours: "Working Hours",
+        hoursText: "Mon – Sun: 8:00 AM to 8:00 PM (Emergency Support Available)",
+        btnCallDirect: "📞 Tap to Call Immediately",
+        footerAreas: "R. K. Nagar, Kolhapur • Pune • Goa • Western Maharashtra",
+        footerCopy: "© 2026 Apex Borewells & Pump Services (Prop. Madhukar Patil). All rights reserved.",
+        mobCall: "📞 Call Now",
+        mobWa: "💬 WhatsApp"
+      },
+      mr: {
+        brandName: "अ‍ॅपेक्स बोअरवेल्स अँड पंप सर्व्हिसेस",
+        brandTag: "कोल्हापूर • पुणे • गोवा",
+        navServices: "सेवा",
+        navAreas: "सर्व्हिस एरिया",
+        navWhy: "आमची वैशिष्ट्ये",
+        navContact: "संपर्क",
+        callNow: "आत्ताच कॉल करा",
+        heroBadge: "३०+ वर्षांचा अनुभव • आर. के. नगर, कोल्हापूर • पुणे व गोव्यात सेवा",
+        heroTitle: "बोअरवेल कामे, सबमर्सिबल पंप रिपेअरिंग आणि मोटर रिवायंडिंगची विश्वासार्ह सेवा",
+        heroDesc: "श्री. मधुकर पाटील यांच्या ३०+ वर्षांच्या प्रत्यक्ष अनुभवासह शेतजमीन, घरगुती वापर, हौसिंग सोसायटी, फार्महाऊस आणि इंडस्ट्रियल साईट्ससाठी कोल्हापूर, पुणे आणि गोवा भागात जलद व दर्जेदार बोअरवेल आणि पंप सर्व्हिस.",
+        btnCall: "📞 थेट कॉल करा",
+        btnWa: "💬 WhatsApp वर विचारा",
+        btnQuote: "अंदाजित खर्च (Quote) घ्या",
+        stat1: "वर्षांचा कामाचा अनुभव",
+        stat2: "पंप व बोअरवेलची कामे",
+        stat3: "कोल्हापूर, पुणे आणि गोवा",
+        stat4: "प्रोफेशनल बिलिंग व AMC",
+        srvTag: "आमच्या प्रमुख सेवा",
+        srvHeading: "बोअरवेल आणि मोटर रिपेअरिंगच्या सर्व सेवा",
+        srvSub: "शेती, घरगुती, सोसायटी आणि व्यावसायिक पाण्याच्या मोटारींसाठी संपूर्ण तांत्रिक सेवा.",
+        s1Title: "सबमर्सिबल पंप रिपेअरिंग व बसवणे",
+        s1Desc: "सर्व नामांकित कंपन्यांचे V4, V6, V8 सबमर्सिबल आणि ओपन-वेल पंप रिपेअरिंग, बसवणे (Installation) आणि सर्व्हिसिंग.",
+        s2Title: "बोअरवेल ड्रिलिंग आणि फ्लशिंग (स्वच्छता)",
+        s2Desc: "नवीन बोअरवेल काम, हाय-प्रेशर एअर कॉम्प्रेसरने जुना बोअर स्वच्छ करणे (Flushing) आणि पाण्याचा प्रवाह वाढवणे.",
+        s3Title: "इलेक्ट्रिक मोटर रिवायंडिंग",
+        s3Desc: "सिंगल-फेज आणि थ्री-फेज सबमर्सिबल, मोनोब्लॉक आणि इंडस्ट्रियल मोटारींचे १००% कॉपर वायरने अचूक रिवायंडिंग.",
+        s4Title: "बोअरमध्ये अडकलेली मोटर/पाईप काढणे",
+        s4Desc: "खोल बोअरवेलमध्ये पडलेली किंवा अडकलेली मोटर, पाईप आणि केबल केसिंगला धक्का न लावता सुरक्षित बाहेर काढणे.",
+        s5Title: "स्टार्टर, कंट्रोल पॅनेल व केबल काम",
+        s5Desc: "ऑटो-स्विच, DOL/Star-Delta स्टार्टर, फ्लॅट केबल आणि ड्राय-रन प्रोटेक्शन पॅनेल बसवणे व दुरुस्ती.",
+        s6Title: "सोसायटी, फार्महाऊस व इंडस्ट्रियल AMC",
+        s6Desc: "पुणे, गोवा आणि कोल्हापूरमधील सोसायट्या, रिसॉर्ट्स, कारखाने आणि फार्महाऊससाठी वार्षिक देखभाल सेवा.",
+        areaTag: "विस्तृत कार्यक्षेत्र",
+        areaHeading: "आम्ही कोणत्या भागात सेवा देतो",
+        areaSub: "आर. के. नगर, कोल्हापूर येथे मुख्य वर्कशॉप असून पुणे, गोवा आणि आसपासच्या जिल्ह्यांसाठी खास ऑन-साईट टीम उपलब्ध आहे.",
+        a1Badge: "मुख्य केंद्र • दैनंदिन सेवा",
+        a1Title: "कोल्हापूर आणि पश्चिम महाराष्ट्र",
+        a1Desc: "तातडीची घरपोच दुरुस्ती, वर्कशॉपमध्ये मोटर रिवायंडिंग आणि शेती/घरगुती बोअरवेलची सर्व कामे.",
+        a1l1: "आर. के. नगर, कोल्हापूर शहर, करवीर, कागल, इचलकरंजी",
+        a1l2: "पन्हाळा, हातकणंगले, शिरोळ, गडहिंग्लज",
+        a1l3: "सांगली, मिरज, सातारा, कराड आणि निपाणी परिसर",
+        a2Badge: "सोसायटी व कमर्शियल प्रोजेक्ट्स",
+        a2Title: "पुणे आणि पिंपरी-चिंचवड (PCMC)",
+        a2Desc: "बिल्डर्स, हौसिंग सोसायट्या, फार्महाऊस आणि कंपन्यांसाठी बोअरवेल व हेव्ही पंप इन्स्टॉलेशन प्रोजेक्ट्स.",
+        a2l1: "पुणे शहर, पिंपरी-चिंचवड (PCMC)",
+        a2l2: "हिंजवडी, वाकड, बाणेर, वाघोली, खराडी",
+        a2l3: "मुळशी, लोणावळा, शिरवळ आणि MIDC परिसर",
+        a3Badge: "रिसॉर्ट्स व फार्महाऊस",
+        a3Title: "गोवा आणि कोकण पट्टा",
+        a3Desc: "किनारपट्टीच्या भागासाठी खास स्टेनलेस-स्टील पंप सेटअप, बोअरवेल कामे आणि रिसॉर्ट पंप सर्व्हिसिंग.",
+        a3l1: "उत्तर गोवा (म्हापसा, पणजी, कळंगुट, पेडणे)",
+        a3l2: "दक्षिण गोवा (मडगाव, फोंडा, वास्को, काणकोण)",
+        a3l3: "सिंधुदुर्ग, सावंतवाडी, कुडाळ आणि रत्नागिरी",
+        whyTag: "विश्वास आणि दर्जा",
+        whyHeading: "ग्राहक अ‍ॅपेक्स सर्व्हिसेसचीच निवड का करतात?",
+        w1Title: "३०+ वर्षांचा विश्वासार्ह तांत्रिक अनुभव",
+        w1Desc: "श्री. मधुकर पाटील यांच्या मार्गदर्शनाखाली ISI दर्जाची १००% कॉपर वायर आणि ओरिजिनल बुश, सील व बेअरिंग्सचा वापर.",
+        w2Title: "तातडीची सेवा (Quick Response)",
+        w2Desc: "पाण्याचा प्रश्न थांबू शकत नाही—शेती, सोसायटी आणि हॉटेलमधील पंप बंद पडल्यास प्राधान्याने काम.",
+        w3Title: "योग्य दर आणि पारदर्शक अंदाज",
+        w3Desc: "कोणतेही मोठे काम सुरू करण्यापूर्वी पंप/बोअर तपासणी करून खर्चाचा स्पष्ट अंदाज दिला जातो.",
+        w4Title: "प्रोफेशनल बिलिंग व कामाची खात्री",
+        w4Desc: "सोसायट्या, बिल्डर्स, रिसॉर्ट्स आणि कंपन्यांसाठी व्यवस्थित बिलिंग आणि नियमित फॉलो-अप.",
+        cntTag: "साईट व्हिजिट बुक करा",
+        cntHeading: "कॉल बॅक किंवा WhatsApp वर माहिती मिळवा",
+        cntSub: "तुमचे शहर आणि कामाचा तपशील भरा—बटण दाबताच तुमचा मेसेज थेट आमच्या WhatsApp वर येईल.",
+        fName: "तुमचे नाव *",
+        fPhone: "मोबाईल नंबर *",
+        fCity: "तुमचे शहर / भाग *",
+        fService: "कोणते काम आहे? *",
+        fMsg: "कामाबद्दल थोडक्यात माहिती",
+        fSubmit: "💬 WhatsApp वर मेसेज पाठवा",
+        infoTitle: "थेट संपर्क साधा",
+        infoSub: "मोटारीचा तातडीचा बिघाड किंवा नवीन बोअरवेलच्या कामासाठी आमच्या टीमशी थेट बोला.",
+        lblProprietor: "प्रोप्रायटर आणि तांत्रिक प्रमुख",
+        proprietorName: "श्री. मधुकर पाटील (३०+ वर्षांचा अनुभव)",
+        lblPhone: "फोन / WhatsApp",
+        lblOffice: "मुख्य वर्कशॉप (कोल्हापूर)",
+        officeAddr: CONFIG.addressMr,
+        lblHours: "कामाची वेळ",
+        hoursText: "सोमवार ते रविवार: सकाळी ८ ते रात्री ८ (तातडीची सेवा उपलब्ध)",
+        btnCallDirect: "📞 थेट फोन करण्यासाठी येथे दाबा",
+        footerAreas: "आर. के. नगर, कोल्हापूर • पुणे • गोवा • पश्चिम महाराष्ट्र",
+        footerCopy: "© २०२६ अ‍ॅपेक्स बोअरवेल्स अँड पंप सर्व्हिसेस (प्रोप्रा. मधुकर पाटील). सर्व हक्क राखीव.",
+        mobCall: "📞 कॉल करा",
+        mobWa: "💬 WhatsApp"
+      }
+    };
+
+    // Smart Fallback: checks .jpg / .png / .jpeg locally, then uses online backup
+    function handleSmartImageFallback(img) {
+      const list = (img.dataset.fallbacks || "").split(",").filter(Boolean);
+      const idx = parseInt(img.dataset.fbIndex || "0", 10);
+      if (idx < list.length) {
+        const nextSrc = list[idx].trim();
+        img.dataset.fbIndex = String(idx + 1);
+        if (nextSrc.startsWith("http")) {
+          img.parentElement.classList.remove("studio-photo");
+        }
+        img.src = nextSrc;
+      } else {
+        img.style.display = "none";
+      }
+    }
+
+    function applyConfig() {
+      document.querySelectorAll(".js-call-link").forEach(el => {
+        el.href = "tel:" + CONFIG.phoneTel;
+      });
+      document.querySelectorAll(".js-phone-display").forEach(el => {
+        el.textContent = CONFIG.phoneDisplay;
+      });
+      const defaultWaText = encodeURIComponent("Hello Apex Borewells & Pump Services, I need information about borewell / pump service.");
+      document.querySelectorAll(".js-wa-direct").forEach(el => {
+        el.href = `https://wa.me/${CONFIG.whatsappNumber}?text=${defaultWaText}`;
+      });
+    }
+
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.getElementById("btnEn").classList.toggle("active", lang === "en");
+      document.getElementById("btnMr").classList.toggle("active", lang === "mr");
+
+      const dict = TRANSLATIONS[lang];
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+    }
+
+    function sendWhatsApp(event) {
+      event.preventDefault();
+      const name = document.getElementById("custName").value.trim();
+      const phone = document.getElementById("custPhone").value.trim();
+      const city = document.getElementById("custCity").value;
+      const service = document.getElementById("custService").value;
+      const msg = document.getElementById("custMsg").value.trim() || "Please call me back.";
+
+      const text =
+        `*New Website Inquiry - Apex Borewells*%0A` +
+        `Name: ${encodeURIComponent(name)}%0A` +
+        `Phone: ${encodeURIComponent(phone)}%0A` +
+        `City: ${encodeURIComponent(city)}%0A` +
+        `Service: ${encodeURIComponent(service)}%0A` +
+        `Details: ${encodeURIComponent(msg)}`;
+
+      window.open(`https://wa.me/${CONFIG.whatsappNumber}?text=${text}`, "_blank");
+    }
+
+    // Lightweight Scroll Reveal Animation
+    function initScrollReveal() {
+      const items = document.querySelectorAll(".reveal");
+      if (!("IntersectionObserver" in window)) {
+        items.forEach(el => el.classList.add("visible"));
+        return;
+      }
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      items.forEach((el, i) => {
+        el.style.transitionDelay = (i % 3) * 70 + "ms";
+        observer.observe(el);
+      });
+    }
+
+    // Smooth Number Counter Animation (30+ and 1,500+)
+    function initCounters() {
+      const counters = document.querySelectorAll(".js-counter");
+      counters.forEach(counter => {
+        const target = parseInt(counter.dataset.target, 10);
+        const suffix = counter.dataset.suffix || "";
+        const duration = 1200;
+        const startTime = performance.now();
+
+        function update(now) {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const current = Math.floor(eased * target);
+          counter.textContent = current.toLocaleString("en-IN") + suffix;
+          if (progress < 1) {
+            requestAnimationFrame(update);
+          } else {
+            counter.textContent = target.toLocaleString("en-IN") + suffix;
+          }
+        }
+        requestAnimationFrame(update);
+      });
+    }
+
+    applyConfig();
+    initScrollReveal();
+    initCounters();
+  </script>
+</body>
+</html>
